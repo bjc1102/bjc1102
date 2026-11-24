@@ -17,6 +17,7 @@ AI Engineer | GenAI + Security & Cloud Architecture
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[Shirudo] 서명과 TPM 증명으로 보는 Shirudo의 보호 구조](https://aibox.today/shirudo-signing-tpm-attestation/) - Nov 24, 2026
 - [[Malware] Windows 실행 파일 정적 분석과 Stuxnet 증거 읽기](https://aibox.today/windows-pe-static-analysis-stuxnet/) - Nov 21, 2026
 - [[DFIR] USB 이미지에서 MBR 파티션 표와 미할당 구간 읽기](https://aibox.today/usb-mbr-unallocated-space/) - Nov 20, 2026
 - [[Security] 미국은 왜 해외 데이터센터의 GPU 이용자까지 살피나](https://aibox.today/bis-remote-compute-and-artex/) - Nov 19, 2026
@@ -26,7 +27,6 @@ AI Engineer | GenAI + Security & Cloud Architecture
 - [[AI Agent] 2기 3주차: Basic RAG와 근거 기반 답변](https://aibox.today/ai-agent-course-2-week-3-basic-rag/) - Nov 7, 2026
 - [[AI Agent] 2기 2주차: 프롬프트 구성과 모델 최적화](https://aibox.today/ai-agent-course-2-week-2-prompt-design-model-optimization/) - Oct 29, 2026
 - [[LLM] Transformer의 토큰 생성과 구조화 출력](https://aibox.today/transformer-generation-structured-output/) - Oct 28, 2026
-- [[AI Agent] 2기 1주차: LLM 구성과 출력 제어](https://aibox.today/ai-agent-course-2-week-1-llm-components-output-control/) - Oct 24, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
