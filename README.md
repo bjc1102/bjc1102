@@ -17,6 +17,7 @@ AI Engineer | GenAI + Security & Cloud Architecture
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[AI Agent] 2기 6주차: Tool과 ReAct 기반 단일 Agent](https://aibox.today/ai-agent-course-2-week-6-single-agent/) - Nov 28, 2026
 - [[DFIR] Volatility 3 메모리 분석: 프로세스, 연결, 인젝션, 타임라인](https://aibox.today/volatility3-memory-analysis/) - Nov 28, 2026
 - [[DFIR] 파일 카빙과 메모리 잔존물: 시그니처, 해시, 페이지 파일 대조](https://aibox.today/file-carving-and-pagefile-remnants/) - Nov 26, 2026
 - [[Shirudo] 서명과 TPM 증명으로 보는 Shirudo의 보호 구조](https://aibox.today/shirudo-signing-tpm-attestation/) - Nov 24, 2026
@@ -26,7 +27,6 @@ AI Engineer | GenAI + Security & Cloud Architecture
 - [[AI Agent] 2기 5주차: Advanced RAG의 개선 효과 해석하기](https://aibox.today/ai-agent-course-2-week-5-advanced-rag/) - Nov 18, 2026
 - [[AI Agent] 2기 4주차: LLM 평가 방법과 RAG 지표 이해하기](https://aibox.today/ai-agent-course-2-week-4-rag-evaluation/) - Nov 14, 2026
 - [[논문 리뷰] Latrodectus 이해하기](https://aibox.today/latrodectus-analysis-evidence-and-limits/) - Nov 13, 2026
-- [[AI Agent] 2기 3주차: Basic RAG와 근거 기반 답변](https://aibox.today/ai-agent-course-2-week-3-basic-rag/) - Nov 7, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
