@@ -17,6 +17,7 @@ AI Engineer | GenAI + Security & Cloud Architecture
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[LLM] 양자화 기초 2편 — 같은 4비트인데 왜 다른 값을 저장할까?](https://aibox.today/llm-quantization-int4-fp4-block-scales/) - Dec 9, 2026
 - [[LLM] 추론 성능의 핵심 지표](https://aibox.today/llm-inference-key-metrics/) - Dec 8, 2026
 - [[Malware] Ghidra로 DarkComet의 암호화 설정 복원하기](https://aibox.today/darkcomet-config-analysis/) - Dec 5, 2026
 - [[AI Agent] 2기 6주차: Tool과 ReAct 기반 단일 Agent](https://aibox.today/ai-agent-course-2-week-6-single-agent/) - Nov 28, 2026
@@ -26,7 +27,6 @@ AI Engineer | GenAI + Security & Cloud Architecture
 - [[Malware] Windows 실행 파일 정적 분석과 Stuxnet 증거 읽기](https://aibox.today/windows-pe-static-analysis-stuxnet/) - Nov 21, 2026
 - [[DFIR] USB 이미지에서 MBR 파티션 표와 미할당 구간 읽기](https://aibox.today/usb-mbr-unallocated-space/) - Nov 20, 2026
 - [[Security] 미국은 왜 해외 데이터센터의 GPU 이용자까지 살피나](https://aibox.today/bis-remote-compute-and-artex/) - Nov 19, 2026
-- [[AI Agent] 2기 5주차: Advanced RAG의 개선 효과 해석하기](https://aibox.today/ai-agent-course-2-week-5-advanced-rag/) - Nov 18, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
