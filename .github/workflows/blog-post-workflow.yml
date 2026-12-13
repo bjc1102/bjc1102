@@ -18,6 +18,7 @@ jobs:
           python3 - <<'PY'
           from email.utils import parsedate_to_datetime
           from pathlib import Path
+          from html import escape
           import re
           import xml.etree.ElementTree as ET
 
@@ -37,18 +38,19 @@ jobs:
               if not title or not link.startswith("https://aibox.today/"):
                   raise ValueError("Invalid blog entry")
               category = re.match(r"^\[([^\]`]+)\]\s+(.+)$", title)
-              if category:
-                  tag, title = category.groups()
-                  lines.append(f"- `{tag}` [{title}]({link})")
-              else:
-                  lines.append(f"- [{title}]({link})")
+              tag, title = category.groups() if category else ("", title)
+              badge = f"<code>{escape(tag)}</code>" if tag else ""
+              lines.append(
+                  f'<tr><td valign="top">{badge}</td>'
+                  f'<td><a href="{escape(link)}">{escape(title)}</a></td></tr>'
+              )
 
           path = Path("README.md")
           start = "<!-- BLOG-POST-LIST:START -->"
           end = "<!-- BLOG-POST-LIST:END -->"
           before, rest = path.read_text().split(start)
           _, after = rest.split(end)
-          path.write_text(before + start + "\n" + "\n".join(lines) + "\n\n" + end + after)
+          path.write_text(before + start + "\n<table>\n" + "\n".join(lines) + "\n</table>\n" + end + after)
           print(f"Selected {len(lines)} of {len(posts)} posts")
           PY
           if ! git diff --quiet -- README.md; then
