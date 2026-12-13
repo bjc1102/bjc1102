@@ -30,12 +30,12 @@ jobs:
               return parsedate_to_datetime(post.findtext("pubDate"))
 
           lines = []
-          for post in sorted(posts, key=published, reverse=True)[:10]:
+          for post in sorted(posts, key=published, reverse=True)[:5]:
               title = " ".join(post.findtext("title").split())
               link = post.findtext("link")
               if not title or not link.startswith("https://aibox.today/"):
                   raise ValueError("Invalid blog entry")
-              lines.append(f"- [{title}]({link}) - {published(post):%b %-d, %Y}")
+              lines.append(f"- [{title}]({link})")
 
           path = Path("README.md")
           start = "<!-- BLOG-POST-LIST:START -->"
