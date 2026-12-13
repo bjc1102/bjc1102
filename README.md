@@ -15,11 +15,11 @@ AWS&nbsp;· Python&nbsp;· Amazon&nbsp;Bedrock&nbsp;· LangChain&nbsp;· Kuberne
 ### Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
-<table>
-<tr><td valign="top"><code>DFIR</code></td><td><a href="https://aibox.today/disk-integrity-and-hidden-volume-recovery/">디스크 무결성과 숨겨진 볼륨 복구: E01 검증, MBR, VBR, 이벤트 1006</a></td></tr>
-<tr><td valign="top"><code>Malware</code></td><td><a href="https://aibox.today/babuk-ransomware-static-analysis/">Ghidra로 분석한 Babuk 랜섬웨어의 실행 흐름과 하이브리드 암호화</a></td></tr>
-<tr><td valign="top"><code>LLM</code></td><td><a href="https://aibox.today/llm-quantization-int4-fp4-block-scales/">양자화 기초 2편 — 같은 4비트인데 왜 다른 값을 저장할까?</a></td></tr>
-<tr><td valign="top"><code>LLM</code></td><td><a href="https://aibox.today/llm-inference-key-metrics/">추론 성능의 핵심 지표</a></td></tr>
-<tr><td valign="top"><code>Malware</code></td><td><a href="https://aibox.today/darkcomet-config-analysis/">Ghidra로 DarkComet의 암호화 설정 복원하기</a></td></tr>
-</table>
+
+- <code>&nbsp;&nbsp;DFIR&nbsp;</code> &nbsp;<a href="https://aibox.today/disk-integrity-and-hidden-volume-recovery/">디스크 무결성과 숨겨진 볼륨 복구: E01 검증, MBR, VBR, 이벤트 1006</a>
+- <code>Malware</code> &nbsp;<a href="https://aibox.today/babuk-ransomware-static-analysis/">Ghidra로 분석한 Babuk 랜섬웨어의 실행 흐름과 하이브리드 암호화</a>
+- <code>&nbsp;&nbsp;LLM&nbsp;&nbsp;</code> &nbsp;<a href="https://aibox.today/llm-quantization-int4-fp4-block-scales/">양자화 기초 2편 — 같은 4비트인데 왜 다른 값을 저장할까?</a>
+- <code>&nbsp;&nbsp;LLM&nbsp;&nbsp;</code> &nbsp;<a href="https://aibox.today/llm-inference-key-metrics/">추론 성능의 핵심 지표</a>
+- <code>Malware</code> &nbsp;<a href="https://aibox.today/darkcomet-config-analysis/">Ghidra로 DarkComet의 암호화 설정 복원하기</a>
+
 <!-- BLOG-POST-LIST:END -->

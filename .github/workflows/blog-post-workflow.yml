@@ -31,7 +31,7 @@ jobs:
           def published(post):
               return parsedate_to_datetime(post.findtext("pubDate"))
 
-          lines = []
+          entries = []
           for post in sorted(posts, key=published, reverse=True)[:5]:
               title = " ".join(post.findtext("title").split())
               link = post.findtext("link")
@@ -39,18 +39,20 @@ jobs:
                   raise ValueError("Invalid blog entry")
               category = re.match(r"^\[([^\]`]+)\]\s+(.+)$", title)
               tag, title = category.groups() if category else ("", title)
-              badge = f"<code>{escape(tag)}</code>" if tag else ""
-              lines.append(
-                  f'<tr><td valign="top">{badge}</td>'
-                  f'<td><a href="{escape(link)}">{escape(title)}</a></td></tr>'
-              )
+              entries.append((tag, title, link))
+
+          width = max(len(tag) for tag, _, _ in entries)
+          lines = []
+          for tag, title, link in entries:
+              label = escape(tag.center(width)).replace(" ", "&nbsp;")
+              lines.append(f'- <code>{label}</code> &nbsp;<a href="{escape(link)}">{escape(title)}</a>')
 
           path = Path("README.md")
           start = "<!-- BLOG-POST-LIST:START -->"
           end = "<!-- BLOG-POST-LIST:END -->"
           before, rest = path.read_text().split(start)
           _, after = rest.split(end)
-          path.write_text(before + start + "\n<table>\n" + "\n".join(lines) + "\n</table>\n" + end + after)
+          path.write_text(before + start + "\n\n" + "\n".join(lines) + "\n\n" + end + after)
           print(f"Selected {len(lines)} of {len(posts)} posts")
           PY
           if ! git diff --quiet -- README.md; then
