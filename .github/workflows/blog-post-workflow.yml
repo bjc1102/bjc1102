@@ -19,7 +19,6 @@ jobs:
           from email.utils import parsedate_to_datetime
           from pathlib import Path
           from html import escape
-          import re
           import xml.etree.ElementTree as ET
 
           # An older post title contains a backspace, which XML 1.0 disallows.
@@ -31,21 +30,13 @@ jobs:
           def published(post):
               return parsedate_to_datetime(post.findtext("pubDate"))
 
-          entries = []
+          lines = []
           for post in sorted(posts, key=published, reverse=True)[:5]:
-              title = " ".join(post.findtext("title").split())
+              title = post.findtext("title")
               link = post.findtext("link")
               if not title or not link.startswith("https://aibox.today/"):
                   raise ValueError("Invalid blog entry")
-              category = re.match(r"^\[([^\]`]+)\]\s+(.+)$", title)
-              tag, title = category.groups() if category else ("", title)
-              entries.append((tag, title, link))
-
-          width = max(len(tag) for tag, _, _ in entries)
-          lines = []
-          for tag, title, link in entries:
-              label = escape(tag.center(width)).replace(" ", "&nbsp;")
-              lines.append(f'- <code>{label}</code> &nbsp;<a href="{escape(link)}">{escape(title)}</a>')
+              lines.append(f'- <a href="{escape(link)}">{escape(title)}</a>')
 
           path = Path("README.md")
           start = "<!-- BLOG-POST-LIST:START -->"
