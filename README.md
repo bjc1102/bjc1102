@@ -17,6 +17,8 @@ AI Engineer | GenAI + Security & Cloud Architecture
 
 ### Latest Blog Posts
 <!-- BLOG-POST-LIST:START -->
+- [[DFIR] 디스크 무결성과 숨겨진 볼륨 복구: E01 검증, MBR, VBR, 이벤트 1006](https://aibox.today/disk-integrity-and-hidden-volume-recovery/) - Dec 12, 2026
+- [[Malware] Ghidra로 분석한 Babuk 랜섬웨어의 실행 흐름과 하이브리드 암호화](https://aibox.today/babuk-ransomware-static-analysis/) - Dec 12, 2026
 - [[LLM] 양자화 기초 2편 — 같은 4비트인데 왜 다른 값을 저장할까?](https://aibox.today/llm-quantization-int4-fp4-block-scales/) - Dec 9, 2026
 - [[LLM] 추론 성능의 핵심 지표](https://aibox.today/llm-inference-key-metrics/) - Dec 8, 2026
 - [[Malware] Ghidra로 DarkComet의 암호화 설정 복원하기](https://aibox.today/darkcomet-config-analysis/) - Dec 5, 2026
@@ -25,8 +27,6 @@ AI Engineer | GenAI + Security & Cloud Architecture
 - [[DFIR] 파일 카빙과 메모리 잔존물: 시그니처, 해시, 페이지 파일 대조](https://aibox.today/file-carving-and-pagefile-remnants/) - Nov 26, 2026
 - [[Shirudo] 서명과 TPM 증명으로 보는 Shirudo의 보호 구조](https://aibox.today/shirudo-signing-tpm-attestation/) - Nov 24, 2026
 - [[Malware] Windows 실행 파일 정적 분석과 Stuxnet 증거 읽기](https://aibox.today/windows-pe-static-analysis-stuxnet/) - Nov 21, 2026
-- [[DFIR] USB 이미지에서 MBR 파티션 표와 미할당 구간 읽기](https://aibox.today/usb-mbr-unallocated-space/) - Nov 20, 2026
-- [[Security] 미국은 왜 해외 데이터센터의 GPU 이용자까지 살피나](https://aibox.today/bis-remote-compute-and-artex/) - Nov 19, 2026
 
 <!-- BLOG-POST-LIST:END -->
 
