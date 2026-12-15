@@ -14,7 +14,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: Update latest blog posts
         run: |
-          curl -fsSL --retry 3 --max-time 30 https://aibox.today/rss/ -o feed.xml
+          curl -fsSL --retry 3 --max-time 30 https://bjchoi.com/rss/ -o feed.xml
           python3 - <<'PY'
           from email.utils import parsedate_to_datetime
           from pathlib import Path
@@ -34,7 +34,7 @@ jobs:
           for post in sorted(posts, key=published, reverse=True)[:5]:
               title = post.findtext("title")
               link = post.findtext("link")
-              if not title or not link.startswith("https://aibox.today/"):
+              if not title or not link.startswith("https://bjchoi.com/"):
                   raise ValueError("Invalid blog entry")
               lines.append(f'- <a href="{escape(link)}">{escape(title)}</a>')
 
