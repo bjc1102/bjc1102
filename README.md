@@ -16,10 +16,10 @@ AWS&nbsp;· Python&nbsp;· Amazon&nbsp;Bedrock&nbsp;· LangChain&nbsp;· Kuberne
 
 <!-- BLOG-POST-LIST:START -->
 
+- <a href="https://bjchoi.com/babuk-ransomware-static-analysis/">[Malware] Babuk 계열 랜섬웨어 악성코드 분석</a>
 - <a href="https://bjchoi.com/windows-artifacts-execution-deletion-and-logs/">[DFIR] Windows 아티팩트 ②: Prefetch, USN Journal, VSS, 보안 이벤트 4624</a>
 - <a href="https://bjchoi.com/windows-artifacts-user-activity-and-usb/">[DFIR] Windows 아티팩트 ①: 메일 헤더, 브라우저, USBSTOR, LNK, ShellBags</a>
 - <a href="https://bjchoi.com/disk-integrity-and-hidden-volume-recovery/">[DFIR] 디스크 무결성과 숨겨진 볼륨 복구: E01 검증, MBR, VBR, 이벤트 1006</a>
-- <a href="https://bjchoi.com/babuk-ransomware-static-analysis/">[Malware] Ghidra로 분석한 Babuk 랜섬웨어의 실행 흐름과 하이브리드 암호화</a>
 - <a href="https://bjchoi.com/llm-quantization-int4-fp4-block-scales/">[LLM] 양자화 기초 2편 — 같은 4비트인데 왜 다른 값을 저장할까?</a>
 
 <!-- BLOG-POST-LIST:END -->
