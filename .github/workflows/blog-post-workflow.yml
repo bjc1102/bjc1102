@@ -31,7 +31,7 @@ jobs:
               return parsedate_to_datetime(post.findtext("pubDate"))
 
           lines = []
-          for post in sorted(posts, key=published, reverse=True)[:5]:
+          for post in sorted(posts, key=published, reverse=True)[:10]:
               title = post.findtext("title")
               link = post.findtext("link")
               if not title or not link.startswith("https://bjchoi.com/"):
