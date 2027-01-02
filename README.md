@@ -20,6 +20,7 @@ Today, I work on GPU infrastructure and LLM serving for cybersecurity. I focus o
 
 <!-- BLOG-POST-LIST:START -->
 
+- <a href="https://bjchoi.com/us-ai-policy-2027/">[Security] 2027년 미국 AI 정책으로 본 사고 책임과 아동 개인정보 보호</a>
 - <a href="https://bjchoi.com/auditbench-security-log-evaluation/">[Security] 로그 세 줄로 이해하는 AuditBench와 보안 분석 AI 평가</a>
 - <a href="https://bjchoi.com/disk-memory-cross-validation-and-reporting/">[DFIR] 디스크·메모리 교차검증과 분석 보고 원칙</a>
 - <a href="https://bjchoi.com/forensic-search-hashset-encoding-regex/">[DFIR] 포렌식 검색 전략: 해시셋, Exact·Substring, 인코딩, 정규식</a>
@@ -29,6 +30,5 @@ Today, I work on GPU infrastructure and LLM serving for cybersecurity. I focus o
 - <a href="https://bjchoi.com/disk-integrity-and-hidden-volume-recovery/">[DFIR] 디스크 무결성과 숨겨진 볼륨 복구: E01 검증, MBR, VBR, 이벤트 1006</a>
 - <a href="https://bjchoi.com/llm-quantization-int4-fp4-block-scales/">[LLM] 양자화 기초 2편 — 같은 4비트인데 왜 다른 값을 저장할까?</a>
 - <a href="https://bjchoi.com/llm-inference-key-metrics/">[LLM] 추론 성능의 핵심 지표</a>
-- <a href="https://bjchoi.com/darkcomet-config-analysis/">[Malware] Ghidra로 DarkComet의 암호화 설정 복원하기</a>
 
 <!-- BLOG-POST-LIST:END -->
